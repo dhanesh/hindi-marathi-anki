@@ -109,7 +109,7 @@ def make_model(language: str, tts_locale: str) -> genanki.Model:
 
 def tts_tag(locale: str) -> str:
     """Build Anki's built-in TTS template tag."""
-    return f"tts {locale} speed=0.85:Devanagari"
+    return f"tts {locale} speed=0.6:Devanagari"
 
 
 HINDI_MODEL = make_model("hindi", "hi_IN")

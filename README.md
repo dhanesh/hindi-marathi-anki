@@ -82,6 +82,21 @@ The cards play audio pronunciation automatically using your device's built-in te
 2. Under "Manage voices", add Hindi
 3. Anki uses system voices automatically
 
+### Adjusting TTS Speed
+
+The cards default to `speed=0.6` (slower than normal). If pronunciation sounds too fast or too slow, you can adjust it directly on the iPad without rebuilding:
+
+1. Open AnkiMobile → tap any deck → tap the **gear icon** → **Card Template**
+2. In the **Front Template**, find `speed=0.6` in the line `{{tts hi_IN speed=0.6:Devanagari}}`
+3. Change the number:
+   - **0.4** = very slow (good for first time hearing new letters)
+   - **0.6** = slow and clear (default — recommended for learning)
+   - **0.8** = moderate
+   - **1.0** = normal speaking speed
+4. Tap **Done** to save
+
+You can set different speeds for Hindi and Marathi decks since they have separate card templates.
+
 ### How to Pace the Stages
 
 **Start with Stage 1 (Alphabet) only.** Hide or suspend the later stages until your child is ready.

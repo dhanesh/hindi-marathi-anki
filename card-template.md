@@ -22,7 +22,7 @@ Same 3 fields as Hindi. The only difference is the TTS language tag in the card 
 
 ```html
 <div class="devanagari">{{Devanagari}}</div>
-{{tts hi_IN speed=0.85:Devanagari}}
+{{tts hi_IN speed=0.6:Devanagari}}
 ```
 
 ### Hindi — Back Template
@@ -38,7 +38,7 @@ Same 3 fields as Hindi. The only difference is the TTS language tag in the card 
 
 ```html
 <div class="devanagari">{{Devanagari}}</div>
-{{tts mr_IN speed=0.85:Devanagari}}
+{{tts mr_IN speed=0.6:Devanagari}}
 ```
 
 ### Marathi — Back Template
@@ -91,7 +91,7 @@ hr {
 
 ## Audio: Built-in TTS (All Platforms)
 
-The `{{tts hi_IN speed=0.85:Devanagari}}` tag in the card template tells Anki to read the Devanagari field aloud using the device's built-in text-to-speech engine.
+The `{{tts hi_IN speed=0.6:Devanagari}}` tag in the card template tells Anki to read the Devanagari field aloud using the device's built-in text-to-speech engine.
 
 **This works on all platforms with zero plugins:**
 
