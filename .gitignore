@@ -1,0 +1,4 @@
+dist/
+*.apkg
+__pycache__/
+.manifold/
