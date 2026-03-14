@@ -58,10 +58,12 @@ Download from the GitHub Releases page:
 The cards play audio pronunciation automatically using your device's built-in text-to-speech. You may need to download the voice pack first:
 
 **On iPad / iPhone:**
-1. Go to **Settings → Accessibility → Spoken Content → Voices**
-2. Tap **Hindi** → Download the **Lekha** voice (or any available Hindi voice)
+1. Go to **Settings → Accessibility → Read & Speak → Voices**
+   *(On older iOS versions this may be called "Spoken Content" instead of "Read & Speak")*
+2. Tap **Hindi** → Download the **Lekha** voice (tap "Enhanced" for better quality)
 3. Tap **Marathi** → Download the available Marathi voice
 4. Return to AnkiMobile — audio now plays automatically when viewing cards
+5. **Important:** Make sure the device mute/silent switch is OFF, or TTS won't play
 
 **On Android:**
 1. Go to **Settings → System → Language & Input → Text-to-Speech Output**

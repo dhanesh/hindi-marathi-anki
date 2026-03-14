@@ -104,10 +104,12 @@ The `{{tts hi_IN speed=0.85:Devanagari}}` tag in the card template tells Anki to
 ### Enabling Hindi/Marathi TTS Voices
 
 **iPad / iPhone:**
-1. Go to **Settings → Accessibility → Spoken Content → Voices**
-2. Tap **Hindi** → Download **Lekha** voice
+1. Go to **Settings → Accessibility → Read & Speak → Voices**
+   *(On older iOS: Settings → Accessibility → Spoken Content → Voices)*
+2. Tap **Hindi** → Download **Lekha** voice (Enhanced quality recommended)
 3. Tap **Marathi** → Download the available voice
-4. Anki will use these voices automatically
+4. Anki uses these voices automatically
+5. **Note:** TTS won't play if the device mute/silent switch is on
 
 **Android:**
 1. Go to **Settings → System → Language & Input → Text-to-Speech**
